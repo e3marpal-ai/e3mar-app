@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "781693197269",
+    "project_id": "e3mar00",
+    "storage_bucket": "e3mar00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:781693197269:android:2b81156378123ce710bb5c",
+        "android_client_info": {
+          "package_name": "com.e3mar.pal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6nGGOXF1mEILYOmiE-NzK3XYmnokfqwE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
