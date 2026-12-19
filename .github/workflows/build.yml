@@ -16,10 +16,8 @@ jobs:
           cat > package.json <<'EOF'
           {"name":"e3mar","version":"1.0.0","dependencies":{"@capacitor/core":"^6.0.0","@capacitor/android":"^6.0.0","@capacitor/push-notifications":"^6.0.0","@aparajita/capacitor-biometric-auth":"^8.0.0"},"devDependencies":{"@capacitor/cli":"^6.0.0"}}
           EOF
-          cat > capacitor.config.ts <<'EOF'
-          import type { CapacitorConfig } from '@capacitor/cli';
-          const config: CapacitorConfig = { appId: 'com.e3mar.pal', appName: 'E3mar', webDir: 'www', server: { url: 'https://e3mar-pal.netlify.app', cleartext: false } };
-          export default config;
+          cat > capacitor.config.json <<'EOF'
+          {"appId":"com.e3mar.pal","appName":"E3mar","webDir":"www","server":{"url":"https://e3mar-pal.netlify.app","cleartext":false}}
           EOF
       - run: npm install
       - run: npx cap add android
